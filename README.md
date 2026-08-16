@@ -59,6 +59,30 @@ Each topic includes a plain-English definition, a beginner-friendly code example
 
 ---
 
+## Classroom Slides (for Lecturers)
+
+Ready-to-teach **PowerPoint decks** for every part, generated from the notes with `tools/generate_slides.py`:
+
+| Deck | Slides | What's Inside |
+|------|--------|---------------|
+| [Part 1 – Core Concepts & Foundations](slides/Part%201%20-%20Core%20Concepts%20%26%20Foundations.pptx) | 17 | DS definition, data types, scales, sources |
+| [Part 2 – Data Processing & Wrangling](slides/Part%202%20-%20Data%20Processing%20%26%20Wrangling.pptx) | 15 | Cleaning, transformation, integration, reduction |
+| [Part 3 – EDA & Visualization](slides/Part%203%20-%20Exploratory%20Data%20Analysis%20%28EDA%29%20%26%20Visualization.pptx) | 18 | Statistics, plots, hypothesis testing, time series |
+| [Part 4 – Programming & Tools](slides/Part%204%20-%20Programming%20%26%20Tools.pptx) | 13 | Python, R, SQL, Git, command line |
+| [Part 5 – Machine Learning Foundations](slides/Part%205%20-%20Machine%20Learning%20Foundations.pptx) | 11 | Supervised/unsupervised learning, evaluation |
+| [Part 6 – Big Data & Databases](slides/Part%206%20-%20Big%20Data%20%26%20Databases.pptx) | 12 | SQL/NoSQL, Hadoop, Spark, Hive |
+| [Part 7 – Data Ethics, Governance & Communication](slides/Part%207%20-%20Data%20Ethics%2C%20Governance%20%26%20Communication.pptx) | 15 | Privacy, fairness, governance, storytelling |
+| [Part 8 – Emerging Topics](slides/Part%208%20-%20Emerging%20Topics.pptx) | 14 | AI/DL, NLP, cloud, MLOps |
+| [Part 9 – Exercises & Solutions](slides/Part%209%20-%20Exercises%20%26%20Solutions.pptx) | 44 | Classroom activity deck (see below) |
+
+**Speaker notes on every slide**: each deck's slides carry the full section text from the notes in the notes pane — open **View → Notes Page** in PowerPoint, or use **Presenter View** while teaching. Students see only the slide; you see the complete source material.
+
+**Part 9 is a classroom-activity deck**: 32 activity slides (one per exercise) with color-coded badges — Conceptual, Coding, Challenge — and the **solution hidden in the speaker notes**, so you can reveal it after the class attempts each exercise.
+
+To regenerate the decks after editing the notes: `pip install python-pptx`, then `python tools/generate_slides.py`.
+
+---
+
 ## Part 1: Core Concepts & Foundations
 
 | Topic | Key Terms |

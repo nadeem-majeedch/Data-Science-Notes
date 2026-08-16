@@ -26,7 +26,8 @@ import pandas as pd
 import numpy as np
 
 # Read the raw clickstream data (CSV, Parquet, etc.)
-df = pd.read_csv("clickstream.csv")
+# The file is provided in the repository: data/clickstream.csv
+df = pd.read_csv("data/clickstream.csv")
 
 # 1. Remove exact duplicate events
 df = df.drop_duplicates(subset=["session_id", "event_timestamp"])

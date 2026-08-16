@@ -32,6 +32,7 @@ Each topic includes a plain-English definition, a beginner-friendly code example
 - [Part 8 - Emerging Topics](Part%208%20-%20Emerging%20Topics.md) — AI/DL, NLP, cloud, MLOps
 - [Part 9 - Exercises & Solutions](Part%209%20-%20Exercises%20%26%20Solutions.md) — Practice problems with solutions
 - [Glossary.md](Glossary.md) — Quick-reference terms by part
+- [data/](data/) — Sample datasets used by the examples (e.g., `clickstream.csv` for Part 2)
 - [README.md](README.md) — This file
 
 ---

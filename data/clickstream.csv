@@ -1,0 +1,13 @@
+session_id,event_timestamp,user_id,session_start,session_end,url,device_type,referrer
+1001,2024-10-01 09:00:00,u101,900,960,/home,desktop,google
+1001,2024-10-01 09:00:00,u101,900,960,/home,desktop,google
+1002,2024-10-01 09:05:00,u102,905,1020,/products/laptop,mobile,facebook
+1003,2024-10-01 09:10:00,,910,940,/checkout,desktop,direct
+1004,2024-10-01 09:15:00,u104,915,1050,/products/phone,,google
+1005,2024-10-01 09:20:00,u105,920,980,/checkout,mobile,
+1006,2024-10-01 09:25:00,u106,925,1015,/home,desktop,ads
+1007,2024-10-01 09:30:00,u107,930,990,/blog/post,,
+1008,2024-10-01 09:35:00,u108,935,1005,/products/tablet,desktop,google
+1008,2024-10-01 09:35:00,u108,935,1005,/products/tablet,desktop,google
+1009,2024-10-01 09:40:00,u109,940,1010,/home,,
+1010,2024-10-01 09:45:00,u110,945,1025,/checkout,mobile,direct

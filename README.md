@@ -21,33 +21,38 @@ Each topic includes a plain-English definition, a beginner-friendly code example
 
 ## Repository Structure
 
-```
-├── Introduction_to_Data_Science_Outlines.md    # Full course outline + weekly schedule
-├── Part 1 - Core Concepts & Foundations.md      # What is DS, data types, sources, collection
-├── Part 2 - Data Processing & Wrangling.md      # Cleaning, transformation, integration, reduction
-├── Part 3 - Exploratory Data Analysis (EDA) & Visualization.md
-├── Part 4 - Programming & Tools.md              # Python, R, SQL, Git, command line
-├── Part 5 - Machine Learning Foundations.md     # Supervised/Unsupervised, evaluation, feature eng
-├── Part 6 - Big Data & Databases.md             # SQL/NoSQL, Hadoop, Spark, Hive
-├── Part 7 - Data Ethics, Governance & Communication.md
-├── Part 8 - Emerging Topics.md                  # AI/DL, NLP, Cloud, MLOps
-├── Part 9 - Exercises & Solutions.md            # Practice problems with solutions
-├── Glossary.md                                  # Quick-reference terms by part
-└── README.md                                    # This file
-```
+- [Introduction_to_Data_Science_Outlines.md](Introduction_to_Data_Science_Outlines.md) — Full course outline + suggested weekly schedule
+- [Part 1 - Core Concepts & Foundations](Part%201%20-%20Core%20Concepts%20%26%20Foundations.md) — What is DS, data types, sources, collection
+- [Part 2 - Data Processing & Wrangling](Part%202%20-%20Data%20Processing%20%26%20Wrangling.md) — Cleaning, transformation, integration, reduction
+- [Part 3 - Exploratory Data Analysis (EDA) & Visualization](Part%203%20-%20Exploratory%20Data%20Analysis%20%28EDA%29%20%26%20Visualization.md) — EDA, statistics, visualization, time series
+- [Part 4 - Programming & Tools](Part%204%20-%20Programming%20%26%20Tools.md) — Python, R, SQL, Git, command line
+- [Part 5 - Machine Learning Foundations](Part%205%20-%20Machine%20Learning%20Foundations.md) — Supervised/unsupervised learning, evaluation, feature engineering
+- [Part 6 - Big Data & Databases](Part%206%20-%20Big%20Data%20%26%20Databases.md) — SQL/NoSQL, Hadoop, Spark, Hive
+- [Part 7 - Data Ethics, Governance & Communication](Part%207%20-%20Data%20Ethics%2C%20Governance%20%26%20Communication.md) — Privacy, fairness, governance, storytelling
+- [Part 8 - Emerging Topics](Part%208%20-%20Emerging%20Topics.md) — AI/DL, NLP, cloud, MLOps
+- [Part 9 - Exercises & Solutions](Part%209%20-%20Exercises%20%26%20Solutions.md) — Practice problems with solutions
+- [Glossary.md](Glossary.md) — Quick-reference terms by part
+- [README.md](README.md) — This file
 
 ---
 
 ## Quick Navigation
 
-| File | What's Inside |
-|------|---------------|
-| `Introduction_to_Data_Science_Outlines.md` | Full course outline + suggested weekly schedule |
-| Part 1 → Part 8 | Core lecture notes (simple explanation → simple example → expert example) |
-| `Part 9 - Exercises & Solutions.md` | Practice problems + solutions (conceptual, coding, challenge) |
-| `Glossary.md` | Every key term defined in one place |
+| # | File | What's Inside |
+|---|------|---------------|
+| – | [Course Outline](Introduction_to_Data_Science_Outlines.md) | Full course outline + suggested weekly schedule |
+| 1 | [Core Concepts & Foundations](Part%201%20-%20Core%20Concepts%20%26%20Foundations.md) | What is DS, data types, sources, collection |
+| 2 | [Data Processing & Wrangling](Part%202%20-%20Data%20Processing%20%26%20Wrangling.md) | Cleaning, transformation, integration, reduction |
+| 3 | [EDA & Visualization](Part%203%20-%20Exploratory%20Data%20Analysis%20%28EDA%29%20%26%20Visualization.md) | Statistics, plots, hypothesis testing, time series |
+| 4 | [Programming & Tools](Part%204%20-%20Programming%20%26%20Tools.md) | Python, R, SQL, Git, command line |
+| 5 | [Machine Learning Foundations](Part%205%20-%20Machine%20Learning%20Foundations.md) | Supervised/unsupervised learning, evaluation, feature engineering |
+| 6 | [Big Data & Databases](Part%206%20-%20Big%20Data%20%26%20Databases.md) | SQL/NoSQL, Hadoop, Spark, Hive |
+| 7 | [Data Ethics, Governance & Communication](Part%207%20-%20Data%20Ethics%2C%20Governance%20%26%20Communication.md) | Privacy, fairness, governance, storytelling |
+| 8 | [Emerging Topics](Part%208%20-%20Emerging%20Topics.md) | AI/DL, NLP, cloud, MLOps |
+| 9 | [Exercises & Solutions](Part%209%20-%20Exercises%20%26%20Solutions.md) | Practice problems + solutions (conceptual, coding, challenge) |
+| – | [Glossary](Glossary.md) | Every key term defined in one place |
 
-**Suggested reading order**: Outline → Part 1 → … → Part 8, then practice with Part 9. Use `Glossary.md` for quick revision.
+**Suggested reading order**: [Outline](Introduction_to_Data_Science_Outlines.md) → Part 1 → … → Part 8, then practice with [Part 9](Part%209%20-%20Exercises%20%26%20Solutions.md). Use the [Glossary](Glossary.md) for quick revision.
 
 > **Note to students**: The parts build on each other. Part N+1 assumes you understand Part N.
 
